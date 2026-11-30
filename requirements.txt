@@ -1,0 +1,12 @@
+# Analisi e GUI (necessari)
+numpy>=1.23
+scipy>=1.9
+pyqtgraph>=0.13
+PyQt5>=5.15        # in alternativa: PyQt6
+
+# Cattura live da SDR (opzionale — l'app funziona in "solo file" senza)
+# SoapySDR NON si installa da pip: va installato a livello di sistema
+# insieme ai moduli driver della tua SDR. Vedi README.
+
+
+pip install numpy scipy pyqtgraph PyQt5 PyQt6
